@@ -1,0 +1,15 @@
+{
+  "name": "spiral",
+  "version": "1.0.0",
+  "description": "Your 3AM reality-check agent. Text it when you're in your head.",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts"
+  },
+  "dependencies": {
+    "@photon-ai/imessage-kit": "^2.1.2",
+    "dotenv": "^16.4.5",
+    "openai": "^4.104.0"
+  }
+}
